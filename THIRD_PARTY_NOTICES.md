@@ -25,3 +25,12 @@ This summary is not legal advice. Read the full licence at the address above.
 - Licence: MIT
 - Use: draws the diagrams in `docs/diagrams/` from Mermaid text. The pictures are generated markup. No Pele code is
   included in the plugin or in the repository, and users never run it.
+
+## OMG BPMN 2.0 schema (tests only)
+
+- Files: `tests/bpmn20_schema/*.xsd` (BPMN20, Semantic, BPMNDI, DI, DC)
+- Source: Object Management Group, https://www.omg.org/spec/BPMN/20100501/
+- Use: the tests check every exported `.bpmn` against the official standard. The files are copied unmodified. They are
+  not part of the installed plugin.
+- Licence: the files carry no licence header. OMG publishes them for anyone implementing the standard. Not checked
+  further.

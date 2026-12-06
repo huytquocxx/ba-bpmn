@@ -92,6 +92,8 @@ installs a self-contained copy of its folder and Antigravity documents no folder
 | The server starts through its `bpmn-mcp` command and works when an AI tool launches it | Tested on Windows with a Python client |
 | It runs on Linux and on Python 3.10 | Tested on GitHub: Ubuntu and Windows, Python 3.10 and 3.13, the checks and 110 or 111 tests on each (the one Linux skip is a Windows-only test) |
 | The file opens in Camunda Modeler itself | Not tested |
+| The `.bpmn` follows the official BPMN 2.0 standard (OMG schema) | Tested: every exported element type passes |
+| The file opens in Bizagi Modeler (Export/Import, then Import, then BPMN) | Not tested in Bizagi. Bizagi imports standard BPMN 2.0 files, and ours pass the standard |
 | Install and use in Claude | Not tested (manifests follow Anthropic's documentation) |
 | Install and use in Codex | Not tested (follows the draw.io plugin and the Codex checks of `sebahrens/bpmn-mcp`) |
 | Install and use in Antigravity | Not tested (follows the draw.io plugin and Google's docs; paths differ between sources) |
